@@ -1,0 +1,18 @@
+<svg width="220" height="240" viewBox="0 0 220 240" xmlns="http://www.w3.org/2000/svg">
+  <title>Justbridge AGH</title>
+  <defs>
+    <linearGradient id="bridge-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1b24" />
+      <stop offset="100%" stop-color="#1d2f3c" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="220" height="240" rx="40" fill="url(#bridge-bg)" />
+  <g transform="translate(110 100)">
+    <path d="M0 -80 C-26 -65 -44 -35 -44 0 C-44 30 -24 52 0 68 C24 52 44 30 44 0 C44 -35 26 -65 0 -80 Z" fill="#1b1207" />
+    <path d="M-70 20 C-94 0 -110 -22 -110 -44 C-110 -72 -88 -92 -64 -92 C-45 -92 -32 -78 -32 -60 C-32 -78 -19 -92 0 -92 C24 -92 46 -72 46 -44 C46 -22 30 0 6 20 C-6 30 -22 40 -34 52 C-46 40 -62 30 -70 20 Z" fill="#006B3C" transform="translate(70 70)" />
+    <path d="M0 0 C12 -10 28 -20 40 -34 C72 0 76 56 40 92 C22 110 -18 110 -36 92 C-72 56 -68 0 -36 -34 C-24 -20 -12 -10 0 0 Z" fill="#A30017" transform="translate(0 80)" />
+  </g>
+  <text x="110" y="210" font-family="Inter, sans-serif" font-size="24" fill="#f0f3f5" text-anchor="middle" letter-spacing="4">
+    JUSTBRIDGE
+  </text>
+</svg>
